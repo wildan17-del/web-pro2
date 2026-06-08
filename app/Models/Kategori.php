@@ -9,7 +9,7 @@ class Kategori extends Model
     protected $guarded = ['id'];
 
     // UBAH: tambahkan huruf 's' agar sesuai dengan database
-    protected $table = 'kategoris'; 
+    protected $table = 'kategori'; 
 
     public function produks()
     {
